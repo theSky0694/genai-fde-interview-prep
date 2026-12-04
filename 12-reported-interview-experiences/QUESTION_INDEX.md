@@ -1,35 +1,40 @@
 # Reported Question Index
 
-Ingested: 22 September 2026; latest sourced batch added 27 November 2026
+Ingested: 22 September 2026; latest sourced batch added 4 December 2026
 
-**Reported experiences:** 19  
+**Reported experiences:** 20  
 **Interview-preparation posts:** 1  
-**Raw question/prompts:** ~170  
-**Normalized themes:** 39
+**Raw question/prompts:** ~190  
+**Normalized themes:** 40
 
 | Theme | Evidence across batches | Roadmap | Current readiness | Priority |
 |---|---:|---|---|---|
-| RAG / retrieval architecture | 12/19 + prep post | Stages 3–4 | Untested | P0 |
+| RAG / retrieval architecture | 13/20 + prep post | Stages 3–4 | Untested | P0 |
 | Chunking / long-document retrieval | 6/17 | Stage 3 | Untested | P0 |
 | Hybrid retrieval / BM25 / RRF | 4/16 | Stage 3 | Untested | P0 |
-| Agents / LangGraph / tool flow | 13/19 | Stage 5 | Untested | P0 |
-| Python backend / async / FastAPI | 7/17 | Stage 1B | Untested | P0 |
-| GenAI system design / production | 16/19 | Stages 4 & 7 | Untested | P0 |
+| Agents / LangGraph / tool flow | 14/20 | Stage 5 | Untested | P0 |
+| Python backend / async / FastAPI | 8/18 | Stage 1B | Untested | P0 |
+| GenAI system design / production | 17/20 | Stages 4 & 7 | Untested | P0 |
 | Embeddings / vector semantics | 8/18 | Stages 2–3 | Untested | P1 |
-| MCP / interoperability | 7/18 | Stage 6 | Untested | P1 |
+| MCP / interoperability | 8/19 | Stage 6 | Untested | P1 |
 | Graph / Neo4j / GraphRAG | 2/16 | Stage 3/7 extension | Untested | P1 |
 | Inference / optimization / quantization | 4/16 | Stage 2/7 extension | Untested | P1 |
-| Observability / tracing | 5/16 | Stages 4 & 7 | Untested | P1 |
-| Security / confidential data | 3/18 | Stage 4/7 | Untested | P1 |
+| Observability / tracing | 6/17 | Stages 4 & 7 | Untested | P1 |
+| Security / confidential data | 4/19 | Stage 4/7 | Untested | P1 |
 | SQLAlchemy / DB pooling | 1/16 | Stage 1B extension | Untested | P1 |
 | Conversation/agent memory | 3/17 | Stage 5 | Untested | P1 |
 | Human approval / risky actions | 1/19 | Stages 5 & 7 | Untested | P1 |
+| AI gateway / model-provider policy | 1/20 | Stages 6 & 7 | Untested | P1 |
 | AWS Bedrock / AgentCore | 1/16 | Cloud extension | Untested | P2 |
 | A2A | 1/16 | Stage 6 extension | Untested | P2 |
 | Traditional ML (LR/SVM/time series) | 3/16 | Compact ML track | Untested | P2 |
-| DSA / basic Python coding | 6/16 | Parallel coding track | Untested | P1 |
+| DSA / basic Python coding | 7/17 | Parallel coding track | Untested | P1 |
 | Knowledge freshness / index lifecycle | 1/16 | Stages 3, 4 & 7 | Untested | P1 |
 | Provider resilience / degraded service | 1/16 | Stage 7 | Untested | P1 |
+
+## Evidence update — 4 December 2026
+
+[Batch 015](batch-015-2026-12-04-rag-api-scale-ai-gateway.md) adds one independent first-person candidate account covering six successful Indian AI Engineering/GenAI interview processes. The source is counted once because all processes came from one candidate. Reddit displayed “3d ago” when verified on 4 December and did not expose an exact timestamp in the accessible view. Three non-duplicative drills teach asynchronous chunking/embedding ingestion, capacity-aware million-user RAG design and an AI gateway boundary. A reusable [RAG API, scale and AI gateway lesson](../06-rag-api-scale-ai-gateway.md) and project lab were added. Readiness remains Untested.
 
 ## Evidence update — 27 November 2026
 
@@ -73,7 +78,7 @@ Ingested: 22 September 2026; latest sourced batch added 27 November 2026
 
 ## Interpretation
 
-Eighteen experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
+Twenty experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
 
 ## Batch notes
 
@@ -91,3 +96,4 @@ Eighteen experiences still do not support market-wide frequency claims. They do 
 - [Batch 012 — Context Quality & Grounding Diagnosis](batch-012-2026-11-13-context-quality-grounding.md)
 - [Batch 013 — Enterprise RAG Isolation & Federated Sources](batch-013-2026-11-20-enterprise-rag-isolation-federation.md)
 - [Batch 014 — Human Approval Gates & MCP Transport Boundaries](batch-014-2026-11-27-agent-approval-mcp-transport.md)
+- [Batch 015 — RAG API, Scale & AI Gateway](batch-015-2026-12-04-rag-api-scale-ai-gateway.md)
