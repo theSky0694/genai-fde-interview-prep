@@ -1,28 +1,28 @@
 # Reported Question Index
 
-Ingested: 22 September 2026; latest sourced batch added 4 December 2026
+Ingested: 22 September 2026; latest sourced batch added 11 December 2026
 
-**Reported experiences:** 20  
+**Reported experiences:** 22  
 **Interview-preparation posts:** 1  
-**Raw question/prompts:** ~190  
+**Raw question/prompts:** ~205  
 **Normalized themes:** 40
 
 | Theme | Evidence across batches | Roadmap | Current readiness | Priority |
 |---|---:|---|---|---|
-| RAG / retrieval architecture | 13/20 + prep post | Stages 3–4 | Untested | P0 |
+| RAG / retrieval architecture | 15/22 + prep post | Stages 3–4 | Untested | P0 |
 | Chunking / long-document retrieval | 6/17 | Stage 3 | Untested | P0 |
 | Hybrid retrieval / BM25 / RRF | 4/16 | Stage 3 | Untested | P0 |
-| Agents / LangGraph / tool flow | 14/20 | Stage 5 | Untested | P0 |
-| Python backend / async / FastAPI | 8/18 | Stage 1B | Untested | P0 |
-| GenAI system design / production | 17/20 | Stages 4 & 7 | Untested | P0 |
+| Agents / LangGraph / tool flow | 15/22 | Stage 5 | Untested | P0 |
+| Python backend / async / FastAPI | 9/20 | Stage 1B | Untested | P0 |
+| GenAI system design / production | 18/22 | Stages 4 & 7 | Untested | P0 |
 | Embeddings / vector semantics | 8/18 | Stages 2–3 | Untested | P1 |
-| MCP / interoperability | 8/19 | Stage 6 | Untested | P1 |
+| MCP / interoperability | 9/21 | Stage 6 | Untested | P1 |
 | Graph / Neo4j / GraphRAG | 2/16 | Stage 3/7 extension | Untested | P1 |
 | Inference / optimization / quantization | 4/16 | Stage 2/7 extension | Untested | P1 |
-| Observability / tracing | 6/17 | Stages 4 & 7 | Untested | P1 |
+| Observability / tracing | 7/19 | Stages 4 & 7 | Untested | P1 |
 | Security / confidential data | 4/19 | Stage 4/7 | Untested | P1 |
 | SQLAlchemy / DB pooling | 1/16 | Stage 1B extension | Untested | P1 |
-| Conversation/agent memory | 3/17 | Stage 5 | Untested | P1 |
+| Conversation/agent memory | 4/19 | Stage 5 | Untested | P1 |
 | Human approval / risky actions | 1/19 | Stages 5 & 7 | Untested | P1 |
 | AI gateway / model-provider policy | 1/20 | Stages 6 & 7 | Untested | P1 |
 | AWS Bedrock / AgentCore | 1/16 | Cloud extension | Untested | P2 |
@@ -31,6 +31,10 @@ Ingested: 22 September 2026; latest sourced batch added 4 December 2026
 | DSA / basic Python coding | 7/17 | Parallel coding track | Untested | P1 |
 | Knowledge freshness / index lifecycle | 1/16 | Stages 3, 4 & 7 | Untested | P1 |
 | Provider resilience / degraded service | 1/16 | Stage 7 | Untested | P1 |
+
+## Evidence update — 11 December 2026
+
+[Batch 016](batch-016-2026-12-11-query-evaluation-async.md) adds two independent first-person sources: a current anonymous senior/principal candidate reporting themes observed across 15 interviews at 10 companies, and a newly discovered older GenAI/Python candidate account from Vigneshwaran Ravichandran. Three drills teach clarification versus query decomposition, golden-set quality/cost evaluation and correct Python async boundaries. A reusable [query understanding and golden-set evaluation lesson](../07-query-understanding-golden-set-evaluation.md) was added. The current Reddit source reports themes rather than exact interviewer wording, so its prompts are explicitly normalized; Vigneshwaran's async question preserves the reported wording. Commercial posts with unclear firsthand provenance were excluded. The experience counter increases by two, while readiness remains Untested.
 
 ## Evidence update — 4 December 2026
 
@@ -78,7 +82,7 @@ Ingested: 22 September 2026; latest sourced batch added 4 December 2026
 
 ## Interpretation
 
-Twenty experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
+Twenty-two experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
 
 ## Batch notes
 
@@ -97,3 +101,4 @@ Twenty experiences still do not support market-wide frequency claims. They do pr
 - [Batch 013 — Enterprise RAG Isolation & Federated Sources](batch-013-2026-11-20-enterprise-rag-isolation-federation.md)
 - [Batch 014 — Human Approval Gates & MCP Transport Boundaries](batch-014-2026-11-27-agent-approval-mcp-transport.md)
 - [Batch 015 — RAG API, Scale & AI Gateway](batch-015-2026-12-04-rag-api-scale-ai-gateway.md)
+- [Batch 016 — Query Understanding, Golden Sets & Async Boundaries](batch-016-2026-12-11-query-evaluation-async.md)
