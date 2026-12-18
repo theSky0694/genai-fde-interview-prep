@@ -1,28 +1,28 @@
 # Reported Question Index
 
-Ingested: 22 September 2026; latest sourced batch added 11 December 2026
+Ingested: 22 September 2026; latest sourced batch added 18 December 2026
 
-**Reported experiences:** 22  
+**Reported experiences:** 24  
 **Interview-preparation posts:** 1  
-**Raw question/prompts:** ~205  
-**Normalized themes:** 40
+**Raw question/prompts:** ~213  
+**Normalized themes:** 41
 
 | Theme | Evidence across batches | Roadmap | Current readiness | Priority |
 |---|---:|---|---|---|
-| RAG / retrieval architecture | 15/22 + prep post | Stages 3–4 | Untested | P0 |
-| Chunking / long-document retrieval | 6/17 | Stage 3 | Untested | P0 |
+| RAG / retrieval architecture | 17/24 + prep post | Stages 3–4 | Untested | P0 |
+| Chunking / long-document retrieval | 7/19 | Stage 3 | Untested | P0 |
 | Hybrid retrieval / BM25 / RRF | 4/16 | Stage 3 | Untested | P0 |
-| Agents / LangGraph / tool flow | 15/22 | Stage 5 | Untested | P0 |
+| Agents / LangGraph / tool flow | 16/24 | Stage 5 | Untested | P0 |
 | Python backend / async / FastAPI | 9/20 | Stage 1B | Untested | P0 |
 | GenAI system design / production | 18/22 | Stages 4 & 7 | Untested | P0 |
 | Embeddings / vector semantics | 8/18 | Stages 2–3 | Untested | P1 |
-| MCP / interoperability | 9/21 | Stage 6 | Untested | P1 |
+| MCP / interoperability | 10/23 | Stage 6 | Untested | P1 |
 | Graph / Neo4j / GraphRAG | 2/16 | Stage 3/7 extension | Untested | P1 |
 | Inference / optimization / quantization | 4/16 | Stage 2/7 extension | Untested | P1 |
 | Observability / tracing | 7/19 | Stages 4 & 7 | Untested | P1 |
-| Security / confidential data | 4/19 | Stage 4/7 | Untested | P1 |
+| Security / confidential data | 5/21 | Stage 4/7 | Untested | P1 |
 | SQLAlchemy / DB pooling | 1/16 | Stage 1B extension | Untested | P1 |
-| Conversation/agent memory | 4/19 | Stage 5 | Untested | P1 |
+| Conversation/agent memory | 5/21 | Stage 5 | Untested | P1 |
 | Human approval / risky actions | 1/19 | Stages 5 & 7 | Untested | P1 |
 | AI gateway / model-provider policy | 1/20 | Stages 6 & 7 | Untested | P1 |
 | AWS Bedrock / AgentCore | 1/16 | Cloud extension | Untested | P2 |
@@ -31,6 +31,10 @@ Ingested: 22 September 2026; latest sourced batch added 11 December 2026
 | DSA / basic Python coding | 7/17 | Parallel coding track | Untested | P1 |
 | Knowledge freshness / index lifecycle | 1/16 | Stages 3, 4 & 7 | Untested | P1 |
 | Provider resilience / degraded service | 1/16 | Stage 7 | Untested | P1 |
+
+## Evidence update — 18 December 2026
+
+[Batch 017](batch-017-2026-12-18-multimodal-mcp-memory.md) adds two newly discovered older first-person reports: an anonymous four-year AI Engineer candidate's system-design interview and an anonymous Mastercard AI Engineer SWE-1 process in Pune. Three drills teach visual financial-document RAG, MCP Host/Client/Server/Tool/Resource boundaries, and private on-prem agent memory with PII controls. A reusable [multimodal document RAG lesson](../08-multimodal-document-rag-foundations.md) was added. Recent commercial or explicitly secondhand preparation posts were excluded. The experience counter increases by two; readiness remains Untested.
 
 ## Evidence update — 11 December 2026
 
@@ -82,7 +86,7 @@ Ingested: 22 September 2026; latest sourced batch added 11 December 2026
 
 ## Interpretation
 
-Twenty-two experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
+Twenty-four experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
 
 ## Batch notes
 
@@ -102,3 +106,4 @@ Twenty-two experiences still do not support market-wide frequency claims. They d
 - [Batch 014 — Human Approval Gates & MCP Transport Boundaries](batch-014-2026-11-27-agent-approval-mcp-transport.md)
 - [Batch 015 — RAG API, Scale & AI Gateway](batch-015-2026-12-04-rag-api-scale-ai-gateway.md)
 - [Batch 016 — Query Understanding, Golden Sets & Async Boundaries](batch-016-2026-12-11-query-evaluation-async.md)
+- [Batch 017 — Multimodal RAG, MCP Boundaries & Private Agent Memory](batch-017-2026-12-18-multimodal-mcp-memory.md)
