@@ -102,3 +102,7 @@ Add:
 6. Inject one timeout and one permission denial.
 
 **Expected result:** zero unauthorized evidence in retrieval, prompts, responses and caches; at least 90% source-routing accuracy on the synthetic set; partial responses identify every unavailable required source.
+
+## Transcript evidence extension
+
+After building cited answers and a labeled evaluation set, follow the [transcript extraction and summarization lab](12-reported-interview-experiences/batch-018-2026-12-25-transcript-evidence.md). Begin with numbered synthetic speaker turns. Extract typed facts with source spans before building the summary; retain unknown values and corrections. Use the same fixtures to score extraction and summary separately. Add orchestration only after the Python steps can be inspected individually.
