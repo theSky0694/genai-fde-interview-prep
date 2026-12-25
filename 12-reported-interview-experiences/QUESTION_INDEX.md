@@ -1,10 +1,10 @@
 # Reported Question Index
 
-Ingested: 22 September 2026; latest sourced batch added 18 December 2026
+Ingested: 22 September 2026; latest sourced batch added 25 December 2026
 
-**Reported experiences:** 24  
+**Reported experiences:** 25  
 **Interview-preparation posts:** 1  
-**Raw question/prompts:** ~213  
+**Raw question/prompts:** ~221  
 **Normalized themes:** 41
 
 | Theme | Evidence across batches | Roadmap | Current readiness | Priority |
@@ -31,6 +31,10 @@ Ingested: 22 September 2026; latest sourced batch added 18 December 2026
 | DSA / basic Python coding | 7/17 | Parallel coding track | Untested | P1 |
 | Knowledge freshness / index lifecycle | 1/16 | Stages 3, 4 & 7 | Untested | P1 |
 | Provider resilience / degraded service | 1/16 | Stage 7 | Untested | P1 |
+
+## Evidence update — 25 December 2026
+
+[Batch 018](batch-018-2026-12-25-transcript-evidence.md) adds one independent anonymous Tiger Analytics AI/ML Engineer candidate report posted 1 December 2026. Two paraphrased drills cover structured extraction from noisy transcripts and evidence-backed summaries of long calls. No new normalized theme count or readiness change was inferred.
 
 ## Evidence update — 18 December 2026
 
@@ -86,7 +90,7 @@ Ingested: 22 September 2026; latest sourced batch added 18 December 2026
 
 ## Interpretation
 
-Twenty-four experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
+Twenty-five experiences still do not support market-wide frequency claims. They do provide a stronger role-relevant signal that candidates are expected to connect GenAI concepts with Python, integration boundaries, production failure handling and defensible system design.
 
 ## Batch notes
 
@@ -107,3 +111,4 @@ Twenty-four experiences still do not support market-wide frequency claims. They 
 - [Batch 015 — RAG API, Scale & AI Gateway](batch-015-2026-12-04-rag-api-scale-ai-gateway.md)
 - [Batch 016 — Query Understanding, Golden Sets & Async Boundaries](batch-016-2026-12-11-query-evaluation-async.md)
 - [Batch 017 — Multimodal RAG, MCP Boundaries & Private Agent Memory](batch-017-2026-12-18-multimodal-mcp-memory.md)
+- [Batch 018 — Transcript Evidence](batch-018-2026-12-25-transcript-evidence.md)
